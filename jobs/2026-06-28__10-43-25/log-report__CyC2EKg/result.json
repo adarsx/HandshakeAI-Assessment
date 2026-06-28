@@ -1,0 +1,111 @@
+{
+    "id": "a637a3c2-6c4a-4466-a71c-b35bf2adeb9c",
+    "task_name": "dynamo/log-report",
+    "trial_name": "log-report__CyC2EKg",
+    "trial_uri": "file:///Users/mahira/Desktop/log-report/jobs/2026-06-28__10-43-25/log-report__CyC2EKg",
+    "task_id": {
+        "path": "."
+    },
+    "source": null,
+    "task_checksum": "f608ee83ca5cdf5c0c8681b5d7a1e89e3c43ee13203f5c3a1f6e95f68a262f92",
+    "config": {
+        "task": {
+            "path": ".",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "log-report__CyC2EKg",
+        "trials_dir": "jobs/2026-06-28__10-43-25",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "nop",
+            "import_path": null,
+            "model_name": null,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "env": {},
+            "mcp_servers": []
+        },
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "env": {},
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "env": {},
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "job_id": "9b6dfe53-7093-4604-9765-6b49a84907ac"
+    },
+    "agent_info": {
+        "name": "nop",
+        "version": "1.0.0",
+        "model_info": null
+    },
+    "agent_result": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "exception_info": null,
+    "started_at": "2026-06-28T05:13:25.500331Z",
+    "finished_at": "2026-06-28T05:13:29.542142Z",
+    "environment_setup": {
+        "started_at": "2026-06-28T05:13:25.533818Z",
+        "finished_at": "2026-06-28T05:13:27.001470Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-06-28T05:13:27.001550Z",
+        "finished_at": "2026-06-28T05:13:27.001619Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-06-28T05:13:27.001718Z",
+        "finished_at": "2026-06-28T05:13:27.001811Z"
+    },
+    "verifier": {
+        "started_at": "2026-06-28T05:13:27.466159Z",
+        "finished_at": "2026-06-28T05:13:27.838367Z"
+    },
+    "step_results": null
+}

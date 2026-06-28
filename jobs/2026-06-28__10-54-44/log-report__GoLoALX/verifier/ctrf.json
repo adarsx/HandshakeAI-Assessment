@@ -1,0 +1,50 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 3,
+            "passed": 2,
+            "failed": 1,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1782624286.5565443,
+            "stop": 1782624286.5672286
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_report_exists",
+                "status": "passed",
+                "duration": 0.0003040410000032523,
+                "start": 1782624286.563191,
+                "stop": 1782624286.5636122,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_report_schema",
+                "status": "passed",
+                "duration": 0.00024408200000181068,
+                "start": 1782624286.5636806,
+                "stop": 1782624286.563998,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_report_values",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0002767920000010804,
+                "start": 1782624286.5640516,
+                "stop": 1782624286.5671291,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_report_values():\n        \"\"\"Success criteria 1-3: The report contains the correct statistics.\"\"\"\n        report = json.loads(Path(\"/app/report.json\").read_text())\n    \n>       assert report[\"total_requests\"] == 6\nE       assert 5 == 6\n\n/tests/test_outputs.py:23: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            }
+        ]
+    }
+}
